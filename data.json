@@ -1,0 +1,17 @@
+[
+    {
+        "userName": "bebra@email.com",
+        "password": "$2y$12$TqwJiBliRPyyy1KUYPQx8uFSnn6OjlI6ioO2Cn4tLSHuo74RnIZde",
+        "createdAt": 1778147625
+    },
+    {
+        "userName": "stasgorpinich@gmail.com",
+        "password": "$2y$12$5\/X8UQLIpnXJryaK6YSRU.uBWS4tMTDHybaiNBgXlUch88VdbXh9a",
+        "createdAt": 1778148984
+    },
+    {
+        "userName": "admin@gmail.com",
+        "password": "$2y$12$NLnX1n6KthOEPb3Jn6KFjODzWhPY8qHZAz5ngrTa5LAU\/Op06lrgC",
+        "createdAt": 1778149197
+    }
+]
